@@ -1,4 +1,4 @@
-<img src="https://giphy.com" alt="Coding GIF" width="100%" />
+![Coding GIF](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbjIzNmQzN3Nza2RtcHA0cWs0aHl6aXhvemRvYXV2aDdoNTRuYzd6eSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iIqmM5tTjmpOB9mpbn/giphy.gif)
 👋 Hi, I'm Nikhil</h1>
 
 I am a 2025 Computer Science graduate from KIIT University with a strong foundation in **data analytics, software development, and AI/ML**.  
