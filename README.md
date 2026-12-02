@@ -1,4 +1,4 @@
-![image](https://github.com/NIKHIL0653/NIKHIL0653/blob/main/IMG_20250803_094959%20(1).jpg?raw=true)
+![image]([https://github.com/NIKHIL0653/NIKHIL0653/blob/main/IMG_20250803_094959%20(1).jpg?raw=true](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbjIzNmQzN3Nza2RtcHA0cWs0aHl6aXhvemRvYXV2aDdoNTRuYzd6eSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iIqmM5tTjmpOB9mpbn/giphy.gif))
 <h1 align="center">👋 Hi, I'm Nikhil</h1>
 
 I am a 2025 Computer Science graduate from KIIT University with a strong foundation in **data analytics, software development, and AI/ML**.  
